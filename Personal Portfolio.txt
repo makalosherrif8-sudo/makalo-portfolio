@@ -1,0 +1,21 @@
+========= NAV =========
+.nav__logo
+Makalo
+
+.nav__link
+About Us - Projects - Contact
+
+
+========= HOME =========
+.home__greeting
+Hello, I'm
+
+.home__name
+Makalo <br> Machate
+
+.home__split
+Creative
+
+.home__profession-1 .home__profession-2
+Developer
+& Designer
